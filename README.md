@@ -1,31 +1,17 @@
 # Saints
 
-A skeleton website for a reference on saints: who they are, how they became saints, what each is most famous for, their writings (with an explanation of each book), and their battles, spiritual or literal.
+A static reference on canonization law and six featured saints: Augustine of Hippo, Thomas Aquinas, Francis of Assisi, Teresa of Ávila, Thérèse of Lisieux, and Joan of Arc.
 
-Nothing here is finished writing. Routes, layout, and a typed data file are in place so the content can be added without restructuring the app.
+The site is vanilla HTML, CSS, and JavaScript. `scripts/build.js` reads `research/wiki/` with Node’s built-in `fs` and `path` modules, writes an allowlisted `_site/` directory, and checks that parsed pages are non-empty, internal links resolve, and research logs or lab files never enter the published output.
 
-## Planned sections
-
-- **Home** (`/`) — what the site is for, and links into the sections below.
-- **Saints** (`/saints`) — index of records. Each person has a page at `/saints/[slug]` for years, canonization, what they are famous for, writings with book summaries, and battles.
-- **What is a saint** (`/what-is-a-saint`) — a definition, and the canonization process.
-- **Famous works and literature** (`/works`) — how books by and about saints will be explained.
-- **Battles and struggles** (`/battles`) — spiritual and literal conflicts.
-- **Sources** (`/sources`) — bibliography and how claims will be cited.
-
-Example records live in `data/saints.ts`. They are marked `example: true` and should be replaced.
-
-## Run locally
+## Build locally
 
 ```bash
-npm install
-npm run dev
+node scripts/build.js
 ```
 
-Then open [http://localhost:3000](http://localhost:3000).
+Serve `_site/` with any static file server, then open the local URL. Hash routes such as `#/saints/augustine-of-hippo` work the same way they do on GitHub Pages.
 
-To check the production build:
+## Live site
 
-```bash
-npm run build
-```
+[https://acolyer13.github.io/saints/](https://acolyer13.github.io/saints/)
