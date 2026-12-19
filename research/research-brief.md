@@ -1,0 +1,48 @@
+# Research brief: Saints
+
+This research serves the owner of a reference site on saints. It fixes, from primary texts only, who a saint is in Catholic doctrine, how recognition became law and how that law changed, and—for a closed set of six people—what each wrote, what those books say they are for, and which struggles a primary record actually dates. The six are Augustine of Hippo, Thomas Aquinas, Francis of Assisi, Teresa of Ávila, Thérèse of Lisieux, and Joan of Arc. The site owner will write the pages later. This file does not.
+
+## Questions
+
+Answer in this order. A question is answered only when kept claims cover every clause, each with a quote or exact rule, a date where the text gives one, and a locator.
+
+1. **Current canonization law.** Under the apostolic constitution *Divinus Perfectionis Magister* (25 January 1983), the *Normae servandae* approved 7 February 1983, canon 1403 of the 1983 Code of Canon Law, the instruction *Sanctorum Mater* (17 May 2007), and the motu proprio *Maiorem hac dilectionem* (11 July 2017): what stages does the law name; what waiting periods and officials does it require; what does it require before beatification and before canonization, including any stated miracle count; and what new ground for a cause, with what exact conditions, does the 2017 motu proprio add?
+
+2. **How the law changed.** What do Urban VIII’s *Decreta servanda in canonizatione et beatificatione sanctorum* (Rome, Typographia Rev. Camerae Apostolicae, 1642), including the non-cult rules tied to the decrees of the 1620s and the brief *Caelestis Hierusalem cives*, and the 1917 Code of Canon Law, canons 1999–2141, state about who may authorize public cult and about the ordinary process *per viam non cultus*? Which earlier laws does *Divinus Perfectionis Magister* say it abrogates, in its own words?
+
+3. **Who a saint is, in the Catechism.** Quote the Catechism of the Catholic Church, with paragraph numbers, where it defines what canonizing proclaims, and where it gives the two meanings of “communion of saints.”
+
+4. **Writings of the six.** For each work below, give the title as printed in the primary or critical text, one composition or completion date that text or its critical introduction states, the locator of the opening, and the sentence in which the author names the work’s purpose or names himself or herself: Augustine, *Confessiones* and *De civitate Dei*; Thomas Aquinas, *Summa theologiae*; Teresa of Ávila, *Libro de la vida*; Thérèse of Lisieux, Manuscripts A, B, and C (the autographs, not a later rewritten *Histoire d’une âme*); Francis of Assisi, the *Regula bullata* and the Canticle of the Creatures.
+
+5. **Joan of Arc’s trials.** In the condemnation record and the rehabilitation sentence, as printed from the manuscripts in Jules Quicherat, *Procès de condamnation et de réhabilitation de Jeanne d’Arc* (Paris: Jules Renouard, 1841–1849), what are the date and operative terms of the 1431 sentence, the date that record gives for her death, and the date and operative result of the nullification?
+
+6. **Dated struggles.** For each of Augustine, Francis of Assisi, Teresa of Ávila, Thérèse of Lisieux, and Joan of Arc, cite one struggle, spiritual or literal, that a primary text dates. Give the duration or date in that text’s words and the locator. Do not take the date from a modern retelling.
+
+## Authorities
+
+Each item below was checked, before this brief was closed, as the author’s own law, doctrine, or book, or as an edition of a trial manuscript. Pop summaries are not authorities. If a later book cites one of these for a fact, the cycle reads the original.
+
+- John Paul II, apostolic constitution *Divinus Perfectionis Magister*, 25 January 1983, *AAS* 75 (1983) 349–355. English text: https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_25011983_divinus-perfectionis-magister.html and https://www.causesanti.va/it/documenti/divinus-perfectionis-magister-english.html
+- Congregation for the Causes of Saints, *Normae servandae in inquisitionibus ab Episcopis faciendis in causis Sanctorum*, approved 7 February 1983, *AAS* 75 (1983) 396–403. English text: https://www.vatican.va/roman_curia/congregations/csaints/documents/rc_con_csaints_doc_07021983_norme_en.html
+- *Codex Iuris Canonici* (1983), can. 1403. https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib7-cann1400-1500_en.html
+- Congregation for the Causes of Saints, instruction *Sanctorum Mater*, 17 May 2007. https://www.vatican.va/roman_curia/congregations/csaints/documents/rc_con_csaints_doc_20070517_sanctorum-mater_en.html
+- Francis, motu proprio *Maiorem hac dilectionem*, 11 July 2017. https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio_20170711_maiorem-hac-dilectionem.html
+- *Catechism of the Catholic Church*, Vatican English text, especially paragraphs 828 and 946–962. https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_3_the_church_is_one,_holy,_catholic,_and_apostolic.html and https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.html
+- *Codex Iuris Canonici* (1917), Book IV, Part II, canons 1999–2141, “De causis beatificationis Servorum Dei et canonizationis Beatorum.” Latin text: https://www.intratext.com/IXT/LAT0813/_P7I.HTM (and the parallel French-Latin presentation at https://droitcanonique.fr/codes/cic-1917-15/c-1999-cic-1917-3763)
+- Urban VIII, *Decreta servanda in canonizatione et beatificatione sanctorum* (Rome: Typographia Rev. Camerae Apostolicae, 1642). Primary imprint record: http://uvadoc.uva.es/handle/10324/45484
+- Augustine, *Confessionum libri tredecim* and *De civitate Dei*, Latin text keyed to Migne, *PL* 32 and *PL* 41, on https://www.augustinus.it/latino/
+- Thomas Aquinas, *Summa theologiae*, Leonine text in the Corpus Thomisticum (Busa / Alarcón). https://www.corpusthomisticum.org/sth0000.html
+- Teresa of Ávila, *Libro de la vida*, from the autograph tradition: Silverio de Santa Teresa, *Obras de Santa Teresa de Jesús*, Biblioteca Mística Carmelitana, vol. 1 (Burgos: El Monte Carmelo, 1915), https://archive.org/details/BMC1ObrasDeSantaTeresaDeJessTomoILibroDeLaVida ; and the Monte Carmelo complete works prepared as a critical edition by Tomás Álvarez, https://www.mscperu.org/~mscperuo/espirit/santos_y_sabios/Teresa_de_Avila/Teresa-de-Jesus-Obras-completas.pdf
+- Thérèse of Lisieux, autobiographical Manuscripts A, B, and C, from the Archives of the Carmel of Lisieux (the autograph project, not Mother Agnès’s rewritten 1898 circular). https://archives.carmeldelisieux.fr/en/oeuvres-de-therese/
+- Francis of Assisi, writings in Kajetan Esser’s critical Latin text, and Honorius III’s bull *Solet annuere* (29 November 1223) confirming the *Regula bullata*, as published by the Franciscan Archive. https://franciscan-archive.org/patriarcha/
+- Joan of Arc, trial manuscripts as edited by Jules Quicherat, *Procès de condamnation et de réhabilitation de Jeanne d’Arc, dite La Pucelle*, 5 vols. (Paris: Jules Renouard, 1841–1849). https://archive.org/details/procsdecondam01joanuoft (vol. 1, condemnation) and the rehabilitation volumes on the same archive. Quote the trial text, not Quicherat’s notes.
+
+**Checked and excluded.** Alban Butler, *The Lives of the Fathers, Martyrs, and Other Principal Saints* (London, 1756–1759; Internet Archive record of vol. 1: https://archive.org/details/bim_eighteenth-century_the-lives-of-the-fathers_butler-alban_1756_1) is a compiled hagiography. Its title says it was made from earlier monuments. It is not those monuments. A claim taken from Butler is dropped unless the cycle opens the document Butler cites and the fact is in that document.
+
+## Loop rules
+
+The brief is immutable once the loop starts. Do not edit it. Log claims only in `research/findings.tsv` and `research/findings-log.md`. Never create or edit `program.md`, `results.tsv`, or `research-log.md`. Do not change application code.
+
+**Keep Rule.** KEPT: the claim is backed directly by a Tier-1 primary source (the law, the doctrinal text, the author’s book, or the trial manuscript named above) or by a recognized authority showing the raw evidence, and the cycle opened that source and saw the words. CONTESTED: two high-grade primary sources directly contradict; log both rows and state the split. DROPPED: the claim rests on a secondary retelling, an SEO or devotional summary, marketing copy, or a citation chain that was not opened back to the original. Log every evaluated claim, kept and dropped. Use `supersedes:<id>` when a new row replaces an earlier one. Never fabricate a quotation, number, date, or locator. If the source was not opened, the claim is not kept.
+
+**Cycle constraints.** One cycle answers one question. A cycle may read up to ten sources in full; search snippets and abstracts do not count as a reading. Start from the authorities above and move outward. If a source cites an earlier text for a fact, read that earlier text. After the strongest kept finding of the cycle, run one adversarial search for a limitation, exception, or contrary ruling, and log any counter-evidence that survives. Append the cycle to the log under exactly three headers: “Verified Facts & Numbers”, “Disproven Ideas / Dead Ends”, “Next Open Hypothesis”. Do not edit earlier lines. Stop when every question above is answered, or when three consecutive cycles keep nothing new. Commit and push to `main` at least after each cycle. Do not run a separate audit pass in this session.
